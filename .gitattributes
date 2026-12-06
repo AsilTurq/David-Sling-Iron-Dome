@@ -1,0 +1,9 @@
+# Treat binary DCS models, texture archives, audio, and images cleanly
+*.edm binary
+*.EDM binary
+*.zip binary
+*.wav binary
+*.png binary
+*.dds binary
+*.lua text eol=lf
+*.md text eol=lf
